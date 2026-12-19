@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NICU Bookworms</title>
+<meta name="claude:search" content="Multi-page website for a nonprofit NICU shared-reading program that encourages parents to read to premature and critically ill newborns. Pages cover the program, an annual Bookworm Day with visits from community leaders, research findings, downloadable training guides, original songs and a board book. Bright, playful look built from a caterpillar bookworm logo in red, yellow, green, indigo and purple.">
+<meta name="description" content="NICU Bookworms helps parents of premature and critically ill newborns share books with their babies.">
+<link rel="icon" href="assets/worm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/worm.png" alt=""><span>NICU <b>Bookworms</b></span></a>
+<nav class="nav" aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="program.html">How it works</a><a href="bookworm-day.html">Bookworm Day & leaders</a><a href="research.html">Research</a><a href="training.html">Training</a><a href="music.html">Music</a><a href="book.html">Baby Bookworm</a></nav>
+</div></header>
+<main>
+
+<style>
+.hero{padding:52px 0 64px;background:linear-gradient(180deg,var(--bg) 0 62%,var(--alt) 62%)}
+.hero .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.hero h1 em{font-style:normal;color:var(--hl)}
+.hero .lede{margin-bottom:26px}
+.feat{position:relative}
+.feat .ph{aspect-ratio:5/4;border:8px solid var(--card);box-shadow:0 30px 60px -30px rgba(27,19,104,.5)}
+.feat .worm{position:absolute;width:30%;left:-8%;bottom:-14%;filter:drop-shadow(0 10px 16px rgba(0,0,0,.18))}
+.feat figcaption{padding-left:24%;min-height:3em}
+.stats{margin-top:44px}
+.stat b{display:block;font:600 40px/1 Fredoka,sans-serif;margin-bottom:6px}
+.stat span{font-size:15px;color:var(--mute)}
+.stat:nth-child(1) b{color:var(--red)}.stat:nth-child(2) b{color:#d9a400}.stat:nth-child(3) b{color:#6aa21c}.stat:nth-child(4) b{color:var(--hl)}
+@media(max-width:900px){.hero .split{grid-template-columns:1fr}.feat .worm{left:-2%}}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat b{font-size:32px}.stat{padding:16px}}
+</style>
+<section class="hero"><div class="wrap">
+<div class="split">
+<div>
+<div class="dots" aria-hidden="true" style="margin-bottom:22px"><i style="background:var(--red)"></i><i style="background:var(--yel)"></i><i style="background:var(--grn)"></i><i style="background:var(--ind)"></i><i style="background:var(--pur)"></i></div>
+<h1>Your voice is your baby's <em>first story</em>.</h1>
+<p class="lede">NICU Bookworms helps parents of premature and critically ill newborns share books with their babies from the very first days. It means more loving words for a growing brain, and a real role for parents in a place that can feel out of their hands.</p>
+<div class="cta"><a class="btn b1" href="program.html">How the program works</a><a class="btn b2" href="bookworm-day.html">Bookworm Day</a></div>
+</div>
+<figure class="feat" style="margin:0">
+<div class="ph"><img src="assets/britt-reading.jpg" alt="U.S. Senator Katie Britt reads a picture book to a baby in the NICU"></div>
+<img class="worm" src="assets/worm.png" alt="">
+<figcaption>U.S. Senator Katie Britt reads to a baby in the UAB RNICU on Bookworm Day 2024.</figcaption>
+</figure>
+</div>
+<div class="grid4 stats">
+<div class="card stat"><b>~5,000</b><span>NICU families served since 2021</span></div>
+<div class="card stat"><b>~10,000</b><span>books placed in families' hands</span></div>
+<div class="card stat"><b>3</b><span>Birmingham NICUs: UAB, Children's of Alabama and UAB St.&nbsp;Vincent's</span></div>
+<div class="card stat"><b>2×</b><span>the odds of regular NICU reading in our published study</span></div>
+</div>
+</div></section>
+
+<style>
+.champs{background:var(--ind);color:#fff}
+.champs h2{color:#fff}.champs .lede{color:#cfcaf2}
+.ch{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.ch .ph{border-radius:0;aspect-ratio:4/3}
+.ch div.tx{padding:18px 20px 22px}
+.ch b{display:block;font:600 21px/1.2 Fredoka}
+.ch span{font-size:14.5px;color:#cfcaf2}
+.ch .yr{font:600 15px Fredoka;color:var(--yel);margin-bottom:4px}
+.ch .noimg{aspect-ratio:4/3;display:grid;place-items:center;background:var(--grn)}
+.ch .noimg img{width:46%}
+</style>
+<section class="champs"><div class="wrap">
+<h2>Champions for our smallest readers</h2>
+<p class="lede">Every year, community leaders join our families at the bedside to read and to remind every parent that it's never too early to share a book.</p>
+<div class="grid4" style="margin-top:28px">
+<div class="ch"><div class="ph"><img src="assets/woodfin-reading.jpg" alt="Mayor Randall Woodfin reads a picture book beside a NICU family and their baby" loading="lazy"></div><div class="tx"><div class="yr">2021 &amp; 2026</div><b>Mayor Randall Woodfin</b><span>Read to newborns at the program's launch, and again for its five-year anniversary.</span></div></div>
+<div class="ch"><div class="ph"><img src="assets/sewell-reading.jpg" alt="Rep. Terri Sewell reads a picture book beside a NICU crib" loading="lazy"></div><div class="tx"><div class="yr">2023</div><b>U.S. Rep. Terri A. Sewell</b><span>Opened the first NICU book vending machine.</span></div></div>
+<div class="ch"><div class="ph"><img src="assets/britt-tee.jpg" alt="Senator Katie Britt in a NICU Bookworms shirt reads at a crib" loading="lazy"></div><div class="tx"><div class="yr">2024</div><b>U.S. Senator Katie Britt</b><span>Read to babies in three NICU units.</span></div></div>
+<div class="ch"><div class="ph"><img src="assets/saban-reading.jpg" alt="Terry Saban reads to a baby in an incubator" loading="lazy"></div><div class="tx"><div class="yr">2025</div><b>Terry Saban, Big Al &amp; Blaze</b><span>Read at the bedside with Nick's Kids Foundation, joined by two very popular mascots.</span></div></div>
+</div>
+<div class="cta" style="margin-top:28px"><a class="btn" style="background:var(--yel);color:var(--ind)" href="bookworm-day.html">Photos, stories and news coverage →</a></div>
+</div></section>
+
+<style>
+.tiles a{text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.tiles a:hover{border-color:var(--hl)}
+.tiles .ph{aspect-ratio:16/10;margin:-24px -24px 18px;border-radius:22px 22px 0 0}
+.tiles p{color:var(--mute);font-size:16px;margin:0 0 10px}
+.tiles em{font-style:normal;font-weight:800;color:var(--hl);margin-top:auto}
+</style>
+<style>
+.tq{background:var(--alt)}
+.tq blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 24px 20px;position:relative}
+.tq blockquote::before{content:"“";position:absolute;top:-6px;left:18px;font:600 64px/1 Fredoka;color:var(--grn)}
+.tq blockquote p{font:500 19px/1.45 Fredoka,sans-serif;color:var(--head);margin:18px 0 10px}
+.tq cite{font-style:normal;font-size:14px;color:var(--mute)}
+@media(min-width:901px){.tq .grid3>:nth-child(1){grid-column:span 2}}
+.tq .grid3>:nth-child(1) p{font-size:24px}
+</style>
+<section class="tq"><div class="wrap">
+<h2>In parents' words</h2>
+<p class="lede">What NICU Bookworms parents told us about reading with their babies.</p>
+<div class="grid3" style="margin-top:24px"><blockquote><p>She really enjoys it. She pays attention and seems to really like the colors and the pictures.</p><cite>NICU Bookworms parent</cite></blockquote><blockquote><p>Reading is a special time for sharing “downtime,” or time for calm with baby. Also a great time for my son to practice reading as well.</p><cite>NICU Bookworms parent</cite></blockquote><blockquote><p>He may not understand what is being said, but he loves looking at the colorful pictures in the books and listening to us talk.</p><cite>NICU Bookworms parent</cite></blockquote><blockquote><p>I feel it is also a great bonding tool between me and baby, besides furthering his development!</p><cite>NICU Bookworms parent</cite></blockquote><blockquote><p>She loves to listen to people talk.</p><cite>NICU Bookworms parent</cite></blockquote>
+
+</div>
+</div></section>
+<style>
+.ig{background:var(--card)}
+.ig .igc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.igcard{max-width:400px;width:100%;justify-self:center}
+.igfb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:#fff;aspect-ratio:5/4;border-radius:26px;background:linear-gradient(135deg,#f9a43b,#e1306c 50%,#833ab4);padding:30px;text-align:center}
+.igfb img{width:120px;background:#fff;border-radius:50%;padding:12px}
+.igfb b{font:600 26px/1.2 Fredoka}
+@media(max-width:900px){.ig .igc{grid-template-columns:1fr}}
+</style>
+<section class="ig"><div class="wrap igc">
+<div>
+<h2>Meet our Bookworm babies</h2>
+<p class="lede">Children's of Alabama shared some of our littlest readers with their books. See them on Instagram.</p>
+</div>
+<div class="igcard">
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DB1j5nOpNQZ/" data-instgrm-version="14" style="margin:0;border:0;padding:0;width:100%;background:transparent">
+<a class="igfb" href="https://www.instagram.com/p/DB1j5nOpNQZ/" target="_blank" rel="noopener"><img src="assets/worm.png" alt=""><b>Bookworm babies at Children's of Alabama</b><span>View the photos on Instagram ↗</span></a>
+</blockquote>
+<script async src="https://www.instagram.com/embed.js"></script>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Explore</h2>
+<div class="grid3 tiles" style="margin-top:22px">
+<a class="card" href="research.html"><div class="ph" style="background:var(--ind);display:grid;place-items:center"><span style="font:600 64px Fredoka;color:var(--yel)">34→52%</span></div><h3>The research</h3><p>Our study, the wider evidence, and an honest look at what is and isn't proven.</p><em>Read the findings →</em></a>
+<a class="card" href="training.html"><div class="ph"><img src="assets/family-hold.jpg" alt="A parent holds a baby and a picture book" loading="lazy" style="object-position:50% 40%"></div><h3>Training &amp; tip sheets</h3><p>Free guides for nurses and providers, and simple tip sheets for parents.</p><em>Get the materials →</em></a>
+<a class="card" href="music.html"><div class="ph"><img src="media/warmth-of-my-love.jpg" alt="A parent and newborn silhouetted at sunset" loading="lazy"></div><h3>Songs</h3><p>Original lullabies written for NICU babies and the people who love them.</p><em>Listen and watch →</em></a>
+<a class="card" href="book.html"><div class="ph"><img src="assets/baby-book.jpg" alt="A baby in a NICU crib looks at the Baby Bookworm board book" loading="lazy"></div><h3>Baby Bookworm</h3><p>A board book written for the NICU and given to every family in our units.</p><em>See inside →</em></a>
+<a class="card" href="program.html"><div class="ph"><img src="assets/family-day.jpg" alt="A parent cradles a newborn beside a NICU crib with a book" loading="lazy"></div><h3>How it works</h3><p>What NICU Bookworms is, how reading helps, and answers for staff and families.</p><em>Learn more →</em></a>
+<a class="card" href="bookworm-day.html#news"><div class="ph" style="background:var(--red);display:grid;place-items:center"><span style="font:600 44px Fredoka;color:#fff">In the news</span></div><h3>News coverage</h3><p>TV, newspaper and hospital stories from Alabama and Cincinnati.</p><em>See all coverage →</em></a>
+</div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div>
+<img class="logo" src="assets/logo.png" alt="NICU Bookworms">
+<p style="margin-top:16px">NICU Bookworms is a program of <strong style="color:#fff">Tiny Voices</strong>, a 501(c)(3) nonprofit organization, carried out with UAB Medicine and Children's of Alabama. Books are generously donated by Reach Out and Read–Alabama.</p>
+</div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="program.html">How it works</a></li><li><a href="bookworm-day.html">Bookworm Day & leaders</a></li><li><a href="research.html">Research</a></li><li><a href="training.html">Training</a></li><li><a href="music.html">Music</a></li><li><a href="book.html">Baby Bookworm</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>Viral G. Jain, MD</li><li>Division of Neonatology, UAB</li><li>jain@uab.edu</li><li>Program team: bookworms@uabmc.edu</li></ul></div>
+<p class="fine">&copy; 2026 NICU Bookworms / Tiny Voices. The NICU Bookworms name and logo, original songs and videos, the <em>Baby Bookworm</em> excerpts and all training materials on this site are protected by copyright. Please do not reproduce, modify or distribute them without written permission. Information on this site is educational and does not replace advice from your baby's care team. Families pictured have given consent. Linked news stories belong to their publishers.</p>
+</div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('button.yt')) {
+    b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
+      f.title = b.dataset.title || 'YouTube video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.className = 'ytf';
+      b.replaceWith(f);
+    });
+  }
+}
+</script>
+</body>
+</html>

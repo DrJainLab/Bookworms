@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · NICU Bookworms</title>
+<meta name="claude:search" content="Multi-page website for a nonprofit NICU shared-reading program that encourages parents to read to premature and critically ill newborns. Pages cover the program, an annual Bookworm Day with visits from community leaders, research findings, downloadable training guides, original songs and a board book. Bright, playful look built from a caterpillar bookworm logo in red, yellow, green, indigo and purple.">
+<meta name="description" content="Findings from NICU Bookworms and the wider research on reading in the NICU.">
+<link rel="icon" href="assets/worm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/worm.png" alt=""><span>NICU <b>Bookworms</b></span></a>
+<nav class="nav" aria-label="Pages"><a href="index.html">Home</a><a href="program.html">How it works</a><a href="bookworm-day.html">Bookworm Day & leaders</a><a href="research.html" aria-current="page">Research</a><a href="training.html">Training</a><a href="music.html">Music</a><a href="book.html">Baby Bookworm</a></nav>
+</div></header>
+<main>
+<section class="phead"><div class="wrap"><div class="dots" aria-hidden="true" style="margin-bottom:18px"><i style="background:var(--red)"></i><i style="background:var(--yel)"></i><i style="background:var(--grn)"></i><i style="background:var(--ind)"></i><i style="background:var(--pur)"></i></div><h1>Research</h1><p class="lede">NICU Bookworms started as a study, and we keep measuring. Here's what our own data show, how strong that evidence is, and what the wider literature says.</p></div></section>
+<style>
+.res{background:var(--ind);color:#fff}
+.res h3{color:#fff}.res a{color:var(--yel)}
+.study{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px}
+.study p{color:#dedbf6}
+.bars{display:grid;gap:22px}
+.bar h4{margin:0 0 8px;font-size:16px;font-weight:800}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px;margin-bottom:6px;color:#dedbf6}
+.track{height:22px;background:rgba(255,255,255,.1);border-radius:999px;overflow:hidden}
+.fill{height:100%;border-radius:999px}
+.row b{text-align:right;color:#fff}
+.bar small{display:block;color:#b8b2e6;font-size:13px}
+.next div{background:rgba(255,255,255,.06);border-radius:20px;padding:22px;border:1px solid rgba(255,255,255,.12)}
+.next b{display:block;font:600 28px/1.1 Fredoka;color:var(--grn);margin-bottom:6px}
+.next p{margin:0;font-size:15px;color:#dedbf6}
+.key{display:flex;flex-wrap:wrap;gap:10px 18px;margin:6px 0 26px;font-size:14px;color:var(--mute)}
+.key span{display:inline-flex;align-items:center;gap:6px}.key i{width:12px;height:12px;border-radius:50%;display:block}
+.lit article{display:flex;flex-direction:column}
+.lit h3{font-size:20px;line-height:1.2}.lit p{font-size:16px;color:var(--mute)}
+.lit cite{font-style:normal;font-size:13.5px;color:var(--mute);margin-top:auto}
+.bottom{margin-top:26px;background:var(--alt);border-radius:22px;padding:26px 28px;border-left:8px solid var(--pur)}
+@media(max-width:900px){.study{grid-template-columns:1fr}}
+</style>
+<section class="res"><div class="wrap">
+<div class="study">
+<div>
+<span class="tag t-own">Our study · peer-reviewed · quasi-experimental · n = 317</span>
+<h3 style="font-size:28px">A structured book-sharing program got more NICU parents reading, especially parents who don't enjoy reading themselves.</h3>
+<p>We compared 187 families of high-risk NICU graduates before the program with 130 families after it, surveying them at their first follow-up clinic visit. Exposed parents were about twice as likely to read to their baby at least 3–4 days a week in the NICU. Overall home reading didn't differ, but among parents who don't read for pleasure, the program's effect carried home.</p>
+<p>Parents described less stress, closer bonding and more positive time with their baby.</p>
+<p style="font-size:14px">Jain VG, Kessler C, Lacina L, et al. <a href="https://doi.org/10.1016/j.jpeds.2021.01.003">Encouraging parental reading for high-risk NICU infants</a>. <em>J Pediatr</em> 2021;232:95–102.</p>
+</div>
+<div class="bars">
+<div class="bar"><h4>Reading ≥3–4 days/week in the NICU, all parents</h4>
+<div class="row"><span>Before program</span><div class="track"><div class="fill" style="width:34.5%;background:#8c86c7"></div></div><b>34.5%</b></div>
+<div class="row"><span>With Bookworms</span><div class="track"><div class="fill" style="width:51.5%;background:var(--yel)"></div></div><b>51.5%</b></div>
+<small>Adjusted OR 2.2 (95% CI 1.2–4.0)</small></div>
+<div class="bar"><h4>Parents who don't enjoy reading: in the NICU</h4>
+<div class="row"><span>Before program</span><div class="track"><div class="fill" style="width:18.4%;background:#8c86c7"></div></div><b>18.4%</b></div>
+<div class="row"><span>With Bookworms</span><div class="track"><div class="fill" style="width:46.1%;background:var(--grn)"></div></div><b>46.1%</b></div>
+<small>Adjusted OR 5.0 (95% CI 1.2–21.5)</small></div>
+<div class="bar"><h4>Parents who don't enjoy reading: at home</h4>
+<div class="row"><span>Before program</span><div class="track"><div class="fill" style="width:36.9%;background:#8c86c7"></div></div><b>36.9%</b></div>
+<div class="row"><span>With Bookworms</span><div class="track"><div class="fill" style="width:70%;background:#ff7ac8"></div></div><b>70%</b></div>
+<small>Adjusted OR 3.7 (95% CI 1.1–12.9). A subgroup result with wide intervals, so it needs confirming.</small></div>
+</div>
+</div>
+<div class="grid3 next" style="margin-top:28px">
+<div><b>34% → 75%</b><p>Share of UAB parents reading regularly rose from admission to discharge, in five years of program tracking. This is program monitoring without a comparison group, so it shows change but not cause.</p></div>
+<div><b>Stressed parents</b><p>Our current UAB study screens parents for depression and anxiety and pairs those who screen positive with weekly visits from a Bookworm champion. Early work was presented at the Pediatric Academic Societies meeting in 2024.</p></div>
+<div><b>Coming next</b><p>Results from the expanded UAB cohort are being prepared for peer review. We'll post them here when they're published.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>What the wider research says</h2>
+<p class="lede">Reading programs in the NICU rest on a growing but still young evidence base. We label each study by design so you can weigh it.</p>
+<div class="key"><span><i style="background:#8cc63f"></i>Randomized trial</span><span><i style="background:#f1c40f"></i>Observational or nonrandomized</span><span><i style="background:#ee6b6b"></i>Small or physiologic study</span><span><i style="background:#9b7fd4"></i>Review or qualitative</span></div>
+<div class="grid2 lit">
+<article class="card"><span class="tag t-rct">Randomized trial · n = 95</span><h3>Coaching parents to talk more in the NICU improved 2-year language scores</h3><p>Infants born ≤32 weeks whose parents received a language curriculum heard more adult words by 36 weeks and had lower odds of a low language composite at age 2 (aOR 0.20). Cognitive scores did not differ. This tested talk broadly, not book sharing alone.</p><cite>McGowan EC, Caskey M, Tucker R, et al. <em>J Pediatr</em> 2024;264:113740. <a href="https://doi.org/10.1016/j.jpeds.2023.113740">doi</a></cite></article>
+<article class="card"><span class="tag t-obs">Cohort · n = 36</span><h3>More adult words in the NICU, better later language and cognition</h3><p>In very low birth weight infants, adult word counts at 32 and 36 weeks correlated with Bayley-III language and cognitive scores at 7 and 18 months. Parent talk drove infants' early vocalizations more than other adults did.</p><cite>Caskey M, et al. <em>Pediatrics</em> 2014;133:e578–84 <a href="https://doi.org/10.1542/peds.2013-0104">doi</a> · <em>Pediatrics</em> 2011;128:910–6 <a href="https://doi.org/10.1542/peds.2011-0609">doi</a></cite></article>
+<article class="card"><span class="tag t-obs">Nonrandomized, historical controls · n = 116</span><h3>Picture-book reading in the NICU doubled reading after discharge</h3><p>Three months after discharge, 56% of intervention parents read to their infant three or more times a week versus 23% of controls. Most parents said reading made them feel closer to their baby.</p><cite>Lariviere J, Rennick JE. <em>J Dev Behav Pediatr</em> 2011;32:146–52. <a href="https://doi.org/10.1097/DBP.0b013e318203e3a1">doi</a></cite></article>
+<article class="card"><span class="tag t-sm">Prospective physiologic · n = 18</span><h3>Babies had fewer oxygen dips while parents read</h3><p>Preterm infants (23–31 weeks at birth) had fewer desaturations below 85% during and up to an hour after parental reading, most clearly with live and maternal voices. Small and uncontrolled, so it's a signal, not proof.</p><cite>Scala M, Seo S, Lee-Park J, et al. <em>J Perinatol</em> 2018;38:1536–41. <a href="https://doi.org/10.1038/s41372-018-0198-4">doi</a></cite></article>
+<article class="card"><span class="tag t-sm">Randomized crossover · n = 47</span><h3>A mother's recorded reading voice helped babies stay asleep through noise</h3><p>Recordings of mothers reading children's books made neonates more likely to stay asleep after bursts of NICU noise. Babies ≥35 weeks also woke more often to the voice, a reminder to follow each infant's cues.</p><cite>Shellhaas RA, et al. <em>Pediatrics</em> 2019;144:e20190288. <a href="https://doi.org/10.1542/peds.2019-0288">doi</a></cite></article>
+<article class="card"><span class="tag t-rev">Qualitative · 23 parents</span><h3>Why parents don't read in the NICU</h3><p>Competing responsibilities and the belief that reading isn't developmentally appropriate were the main barriers. Support people and understanding the developmental benefit helped most, which is what programs like ours target.</p><cite>Hill ME, Martin A, DeMauro SB. <em>Acad Pediatr</em> 2023;23:148–54. <a href="https://doi.org/10.1016/j.acap.2022.08.008">doi</a></cite></article>
+<article class="card"><span class="tag t-rev">Scoping review · 8 studies</span><h3>Benefits are consistent, but studies are few and methods limited</h3><p>Of 338 records from 2003–2023, only eight studies met criteria. They point to benefits for infants and caregivers and recommend embedding shared reading in standard NICU care.</p><cite>Farran LK, et al. <em>PLoS One</em> 2025;20:e0318690. <a href="https://doi.org/10.1371/journal.pone.0318690">doi</a></cite></article>
+<article class="card"><span class="tag t-rev">Narrative review</span><h3>How book sharing might work: language, interaction, and parent stress</h3><p>Proposes three pathways: richer language input, more back-and-forth interaction, and lower parental stress with a greater sense of control. Calls for structured clinical trials.</p><cite>Boissel L, et al. <em>Front Pediatr</em> 2022;10:860391. <a href="https://doi.org/10.3389/fped.2022.860391">doi</a></cite></article>
+</div>
+<div class="bottom">
+<h3>Our bottom line</h3>
+<p style="margin:0">The evidence is strongest that NICU programs change what parents do: they talk and read more. The best trial evidence for later language comes from a broader talk-enrichment curriculum. No randomized trial has yet tested NICU book sharing on its own against long-term neurodevelopmental outcomes. Reading is low-cost, low-risk and parents value it, which is why we offer it now while helping to build that evidence.</p>
+</div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div>
+<img class="logo" src="assets/logo.png" alt="NICU Bookworms">
+<p style="margin-top:16px">NICU Bookworms is a program of <strong style="color:#fff">Tiny Voices</strong>, a 501(c)(3) nonprofit organization, carried out with UAB Medicine and Children's of Alabama. Books are generously donated by Reach Out and Read–Alabama.</p>
+</div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="program.html">How it works</a></li><li><a href="bookworm-day.html">Bookworm Day & leaders</a></li><li><a href="research.html">Research</a></li><li><a href="training.html">Training</a></li><li><a href="music.html">Music</a></li><li><a href="book.html">Baby Bookworm</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>Viral G. Jain, MD</li><li>Division of Neonatology, UAB</li><li>jain@uab.edu</li><li>Program team: bookworms@uabmc.edu</li></ul></div>
+<p class="fine">&copy; 2026 NICU Bookworms / Tiny Voices. The NICU Bookworms name and logo, original songs and videos, the <em>Baby Bookworm</em> excerpts and all training materials on this site are protected by copyright. Please do not reproduce, modify or distribute them without written permission. Information on this site is educational and does not replace advice from your baby's care team. Families pictured have given consent. Linked news stories belong to their publishers.</p>
+</div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('button.yt')) {
+    b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
+      f.title = b.dataset.title || 'YouTube video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.className = 'ytf';
+      b.replaceWith(f);
+    });
+  }
+}
+</script>
+</body>
+</html>

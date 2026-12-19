@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music · NICU Bookworms</title>
+<meta name="claude:search" content="Multi-page website for a nonprofit NICU shared-reading program that encourages parents to read to premature and critically ill newborns. Pages cover the program, an annual Bookworm Day with visits from community leaders, research findings, downloadable training guides, original songs and a board book. Bright, playful look built from a caterpillar bookworm logo in red, yellow, green, indigo and purple.">
+<meta name="description" content="Original songs for NICU babies and families.">
+<link rel="icon" href="assets/worm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/worm.png" alt=""><span>NICU <b>Bookworms</b></span></a>
+<nav class="nav" aria-label="Pages"><a href="index.html">Home</a><a href="program.html">How it works</a><a href="bookworm-day.html">Bookworm Day & leaders</a><a href="research.html">Research</a><a href="training.html">Training</a><a href="music.html" aria-current="page">Music</a><a href="book.html">Baby Bookworm</a></nav>
+</div></header>
+<main>
+<section class="phead"><div class="wrap"><div class="dots" aria-hidden="true" style="margin-bottom:18px"><i style="background:var(--red)"></i><i style="background:var(--yel)"></i><i style="background:var(--grn)"></i><i style="background:var(--ind)"></i><i style="background:var(--pur)"></i></div><h1>Songs for the smallest listeners</h1><p class="lede">Dr. Jain writes songs about his NICU patients and the families who love them. Play them at the bedside, share them with a NICU family, or simply listen.</p></div></section>
+<style>
+.song{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.song:last-child{border:0}
+.song video{width:100%;border-radius:22px;background:#000;display:block;aspect-ratio:16/9}
+.song h2{font-size:clamp(26px,3vw,34px)}
+.song p{color:var(--mute)}
+audio{width:100%;margin-top:6px}
+.aud{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px}
+.aud b{font:600 20px Fredoka;color:var(--head)}
+@media(max-width:900px){.song{grid-template-columns:1fr;gap:16px}}
+</style>
+<section><div class="wrap">
+<div class="song"><video controls preload="none" poster="media/sweet-little-baby.jpg" src="media/sweet-little-baby.mp4"></video><div><h2>Sweet Little Baby (NICU Lullaby)</h2><p>Written with members of Zac Brown Band and other musicians, to encourage every parent to read and sing to their baby from birth.</p><p><a href="https://youtu.be/0ST-1NbeB3U" target="_blank" rel="noopener">Also on YouTube ↗</a></p></div></div><div class="song"><video controls preload="none" poster="media/warmth-of-my-love.jpg" src="media/warmth-of-my-love.mp4"></video><div><h2>Warmth of My Love (The NICU Song)</h2><p>An original song for NICU parents and the babies they are waiting to hold.</p><p><a href="https://youtu.be/X1Jo07wYyy8" target="_blank" rel="noopener">Also on YouTube ↗</a></p></div></div><div class="song"><video controls preload="none" poster="media/thanks-to-you.jpg" src="media/thanks-to-you.mp4"></video><div><h2>Thanks To You</h2><p>An original NICU song, with a music video filmed at Cincinnati Children's.</p><p><a href="https://www.youtube.com/watch?v=afKhk1-CP18" target="_blank" rel="noopener">Also on YouTube ↗</a></p></div></div>
+</div></section>
+<p class="wrap small" style="margin-top:-30px;padding-bottom:30px">All songs and videos © Viral G. Jain and co-writers. You are welcome to play them for NICU families; please do not download, re-upload or use them elsewhere without permission.</p>
+<section class="alt"><div class="wrap">
+<h2>Listen only</h2>
+<p class="lede">Audio versions, lighter on data for parents listening on a phone.</p>
+<div class="grid3" style="margin-top:20px">
+<div class="aud"><b>Sweet Little Baby (NICU Lullaby)</b><audio controls preload="none" src="media/sweet-little-baby.mp3"></audio></div>
+<div class="aud"><b>Warmth of My Love</b><audio controls preload="none" src="media/warmth-of-my-love.mp3"></audio></div>
+<div class="aud"><b>Thanks To You (NICU)</b><audio controls preload="none" src="media/thanks-to-you.mp3"></audio></div>
+</div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div>
+<img class="logo" src="assets/logo.png" alt="NICU Bookworms">
+<p style="margin-top:16px">NICU Bookworms is a program of <strong style="color:#fff">Tiny Voices</strong>, a 501(c)(3) nonprofit organization, carried out with UAB Medicine and Children's of Alabama. Books are generously donated by Reach Out and Read–Alabama.</p>
+</div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="program.html">How it works</a></li><li><a href="bookworm-day.html">Bookworm Day & leaders</a></li><li><a href="research.html">Research</a></li><li><a href="training.html">Training</a></li><li><a href="music.html">Music</a></li><li><a href="book.html">Baby Bookworm</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>Viral G. Jain, MD</li><li>Division of Neonatology, UAB</li><li>jain@uab.edu</li><li>Program team: bookworms@uabmc.edu</li></ul></div>
+<p class="fine">&copy; 2026 NICU Bookworms / Tiny Voices. The NICU Bookworms name and logo, original songs and videos, the <em>Baby Bookworm</em> excerpts and all training materials on this site are protected by copyright. Please do not reproduce, modify or distribute them without written permission. Information on this site is educational and does not replace advice from your baby's care team. Families pictured have given consent. Linked news stories belong to their publishers.</p>
+</div></footer>
+<script>
+{
+  for (const b of document.querySelectorAll('button.yt')) {
+    b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
+      f.title = b.dataset.title || 'YouTube video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.className = 'ytf';
+      b.replaceWith(f);
+    });
+  }
+}
+</script>
+</body>
+</html>
